@@ -79,7 +79,7 @@ Connectify/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/aditya038/Connectify-A-MERN-stack-Social-Media-App.git
+git clone https://github.com/SahilC999/Connectify-A-MERN-stack-Social-Media-App.git
 cd Connectify-A-MERN-stack-Social-Media-App
 ```
 
