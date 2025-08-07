@@ -116,4 +116,4 @@ App runs at: `http://localhost:3000`
 
 ## Contact
 
-Made by [Aditya Chauhan](https://github.com/aditya038)
+Made by [Sahil Choutele](https://github.com/SahilC999)
